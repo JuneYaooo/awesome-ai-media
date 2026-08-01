@@ -221,6 +221,7 @@
 | [claude-code-video-toolkit](https://github.com/digitalsamba/claude-code-video-toolkit) | ![](https://img.shields.io/github/stars/digitalsamba/claude-code-video-toolkit?style=flat-square) | ⭐ C | Make videos with Claude Code: script, AI voiceover, music, video clips and render, on open-source models that cost cents |
 | [remotion-superpowers](https://github.com/DojoCodingLabs/remotion-superpowers) | ![](https://img.shields.io/github/stars/DojoCodingLabs/remotion-superpowers?style=flat-square) | ⭐ C | 🎬 Claude Code plugin — full video production studio for Remotion. AI voiceovers, music, stock footage, image/video generation, TikTok captions, 3D, transitions & AI review loop. 5 MCP servers, 13 c... |
 | [AIEVv2](https://github.com/notivn/AIEVv2) | ![](https://img.shields.io/github/stars/notivn/AIEVv2?style=flat-square) | ⭐ C | Automatic AI video editing: Claude directs HyperFrames (HTML + GSAP motion graphics) and Remotion (timeline assembly). Karaoke subtitles, kinetic typography, sound effects, a timeline editor, text-... |
+| [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | ![](https://img.shields.io/github/stars/Orkas-AI/Orkas-VideoStudio?style=flat-square) | ⭐ B | Local-first TypeScript CLI and MCP toolkit for coding-agent-driven video composition, generation, editing, and automatic assembly from editable plans. |
 
 ## Video Editing Libraries
 
