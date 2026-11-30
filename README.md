@@ -192,6 +192,7 @@
 | [aid-studio](https://github.com/shijue-aid/aid-studio) | ![](https://img.shields.io/github/stars/shijue-aid/aid-studio?style=flat-square) | ⭐ C | 开源AI漫剧、AI短剧、AI电影与AI漫画创作平台，支持剧本、角色场景、智能分镜、图片与视频生成、配音及成片预览，多模型接入，可自行部署。预：无限画布、导演台。 |
 | [OpenMontage](https://github.com/charliewwdev/OpenMontage) | ![](https://img.shields.io/github/stars/charliewwdev/OpenMontage?style=flat-square) | ⭐ C | Open-source AI studio for short dramas, short videos and product ads: one-line idea → script, cast, storyboard, video, voice, edit. Self-hosted. | AI 短剧/短视频工坊 |
 | [Jellyfish](https://github.com/Forget-C/Jellyfish) | ![](https://img.shields.io/github/stars/Forget-C/Jellyfish?style=flat-square) | ⭐ C | 端到端的AI短剧生成｜An end-to-end production workspace for AI-generated short dramas. From script input to structured storyboarding, consistency management, shot preparation, video generation, and export. |
+| [plot-party-mcp](https://github.com/kayee-rgb/plot-party-mcp) | ![](https://img.shields.io/github/stars/kayee-rgb/plot-party-mcp?style=flat-square) | ⭐ B | Official remote MCP & agent workflows for [Plot Party](https://plotparty.ai/) — end-to-end AI microdrama studio turning scripts into multi-shot storyboards, character-consistent video clips (Seedance 2.5 4K, Kling 4.0, Veo 3.1), 3D scenes, and 40-language dubbing. |
 
 ## AI Video Analysis and Notes
 
