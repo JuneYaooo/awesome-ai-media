@@ -168,6 +168,7 @@
 | [jav-sub](https://github.com/jaykwok/jav-sub) | ![](https://img.shields.io/github/stars/jaykwok/jav-sub?style=flat-square) | ⭐ C | 为日语视频一键生成日文、中文或双语 SRT 字幕。默认内置本地翻译（Hy-MT3-7B Q4 + CUDA llama.cpp）开箱即用，支持 Qwen3-ASR 识别、字词级时间轴对齐、OpenAI 兼容 API 与在线一键升级，适用于 Windows + NVIDIA 显卡。 |
 | [openshorts](https://github.com/mutonby/openshorts) | ![](https://img.shields.io/github/stars/mutonby/openshorts?style=flat-square) | ⭐ C | Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU s... |
 | [XL_Translator](https://github.com/KlaraGraff/XL_Translator) | ![](https://img.shields.io/github/stars/KlaraGraff/XL_Translator?style=flat-square) | ⭐ C | 大模型文档翻译工具，支持 Excel 翻译、Word 翻译、PPT 翻译、PDF 翻译、CAD 图纸翻译（DWG/DXF）和字幕翻译（SRT/VTT/ASS），双语对照输出，带翻译记忆库，适用于 macOS 和 Windows。Translate Excel, Word, PowerPoint, PDF, CAD drawings and subtitles with any LLM (Op... |
+| [capcut-pro-banorin-video-editor](https://github.com/Ehopatoo/capcut-pro-banorin-video-editor) | ![](https://img.shields.io/github/stars/Ehopatoo/capcut-pro-banorin-video-editor?style=flat-square) | ⭐ C | Capcut Pro Banorin Video Editor provides a video editing workspace for timeline-based projects. |
 
 ## AI Short Drama Generation
 
