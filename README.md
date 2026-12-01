@@ -202,6 +202,7 @@
 | [BibiGPT-v1](https://github.com/JimmyLv/BibiGPT-v1) | ![](https://img.shields.io/github/stars/JimmyLv/BibiGPT-v1?style=flat-square) | ⭐ A | One-click AI video summary — supports Bilibili, YouTube, podcasts |
 | [BiliNote](https://github.com/JefferyHcool/BiliNote) | ![](https://img.shields.io/github/stars/JefferyHcool/BiliNote?style=flat-square) | ⭐ A | AI-powered video note generation from Bilibili and other platforms |
 | [AI-Media2Doc](https://github.com/hanshuaikang/AI-Media2Doc) | ![](https://img.shields.io/github/stars/hanshuaikang/AI-Media2Doc?style=flat-square) | ⭐ A | Turn audio/video into Xiaohongshu posts, public-account articles, mind maps, notes, summaries, subtitles, and screenshot-rich documents |
+| [open-faceless-youtube-script-templates](https://github.com/a1027986420-debug/open-faceless-youtube-script-templates) | ![](https://img.shields.io/github/stars/a1027986420-debug/open-faceless-youtube-script-templates?style=flat-square) | ⭐ C | MIT-licensed faceless YouTube 5-beat script blueprints, YPP inauthentic-content checklist, and caption-grounded niche outlines (EN/ZH) from [NicheCue](https://facelessyoutubeniches.com/) (61 niches, 743 outlines) |
 
 ## AI Digital Human
 
