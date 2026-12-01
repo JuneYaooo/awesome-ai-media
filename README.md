@@ -169,6 +169,8 @@
 | [openshorts](https://github.com/mutonby/openshorts) | ![](https://img.shields.io/github/stars/mutonby/openshorts?style=flat-square) | ⭐ C | Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU s... |
 | [XL_Translator](https://github.com/KlaraGraff/XL_Translator) | ![](https://img.shields.io/github/stars/KlaraGraff/XL_Translator?style=flat-square) | ⭐ C | 大模型文档翻译工具，支持 Excel 翻译、Word 翻译、PPT 翻译、PDF 翻译、CAD 图纸翻译（DWG/DXF）和字幕翻译（SRT/VTT/ASS），双语对照输出，带翻译记忆库，适用于 macOS 和 Windows。Translate Excel, Word, PowerPoint, PDF, CAD drawings and subtitles with any LLM (Op... |
 | [capcut-pro-banorin-video-editor](https://github.com/Ehopatoo/capcut-pro-banorin-video-editor) | ![](https://img.shields.io/github/stars/Ehopatoo/capcut-pro-banorin-video-editor?style=flat-square) | ⭐ C | Capcut Pro Banorin Video Editor provides a video editing workspace for timeline-based projects. |
+| [ViralMint](https://github.com/openclaw-easy/ViralMint) | ![](https://img.shields.io/github/stars/openclaw-easy/ViralMint?style=flat-square) | ⭐ C | Open-source edition of ViralMint (viralmint.net): a local-first AI video editor for creators. Clip long videos into captioned shorts, turn scripts into videos, scout trends, design motion graphics,... |
+| [capcut-pro-lebelin-video-editor](https://github.com/minaboshra933-stack/capcut-pro-lebelin-video-editor) | ![](https://img.shields.io/github/stars/minaboshra933-stack/capcut-pro-lebelin-video-editor?style=flat-square) | ⭐ C | Capcut Pro Lebelin delivers a streamlined editing workspace for structured video projects. |
 
 ## AI Short Drama Generation
 
