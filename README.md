@@ -174,6 +174,7 @@
 | [capcut-pro-banorin-video-editor](https://github.com/Ehopatoo/capcut-pro-banorin-video-editor) | ![](https://img.shields.io/github/stars/Ehopatoo/capcut-pro-banorin-video-editor?style=flat-square) | ⭐ C | Capcut Pro Banorin Video Editor provides a video editing workspace for timeline-based projects. |
 | [ViralMint](https://github.com/openclaw-easy/ViralMint) | ![](https://img.shields.io/github/stars/openclaw-easy/ViralMint?style=flat-square) | ⭐ C | Open-source edition of ViralMint (viralmint.net): a local-first AI video editor for creators. Clip long videos into captioned shorts, turn scripts into videos, scout trends, design motion graphics,... |
 | [capcut-pro-lebelin-video-editor](https://github.com/minaboshra933-stack/capcut-pro-lebelin-video-editor) | ![](https://img.shields.io/github/stars/minaboshra933-stack/capcut-pro-lebelin-video-editor?style=flat-square) | ⭐ C | Capcut Pro Lebelin delivers a streamlined editing workspace for structured video projects. |
+| [Knovum](https://github.com/madebyzan/knovum) | ![](https://img.shields.io/github/stars/madebyzan/knovum?style=flat-square) | ⭐ C | Local-first desktop workspace that transcribes recordings with speaker labels, keeps each answer tied to the timestamp it came from, and turns the selection into burned-in subtitle videos or voiceovers. |
 
 ## AI Short Drama Generation
 
