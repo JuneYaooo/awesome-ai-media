@@ -110,6 +110,7 @@
 | [SoloMCN](https://github.com/ymybxx/SoloMCN) | ![](https://img.shields.io/github/stars/ymybxx/SoloMCN?style=flat-square) | ⭐ C | 把 Claude Code 变成你的短视频团队：不搭工作流，直接让 Claude 干活，从国内热榜、推特热帖到抖音、小红书、B站、YouTube、推特发布。Turn Claude Code into your short-video team — no workflows, from trends and X posts to publishing. |
 | [postiz-cheap](https://github.com/SamurAIGPT/postiz-cheap) | ![](https://img.shields.io/github/stars/SamurAIGPT/postiz-cheap?style=flat-square) | ⭐ C | Free, open-source Postiz alternative: self-host a social media scheduler with an AI post writer, content calendar, and publishing across 8 platforms. MIT licensed; external provider charges may apply. |
 | [scrapeio-agent](https://github.com/xhoantran/scrapeio-agent) | ![](https://img.shields.io/github/stars/xhoantran/scrapeio-agent?style=flat-square) | ⭐ C | Agent skills for social media research: influencer discovery, creator vetting, competitor audits, transcripts, comments, trends, ad libraries. MCP server for TikTok, Instagram, YouTube, X and 29 more. |
+| [ReelFlow](https://github.com/pddamq/ReelFlow) | ![](https://img.shields.io/github/stars/pddamq/ReelFlow?style=flat-square) | ⭐ C | Local-First AI Short-Video Studio & MCP Server — Parse, Transcribe, Deconstruct Viral Hooks, Auto-Clip Livestreams & Multi-Platform Publish (Douyin/TikTok/Bilibili/Xiaohongshu) |
 
 ## Social Media Crawlers
 
@@ -126,6 +127,7 @@
 | [Beav](https://github.com/Jamailar/Beav) | ![](https://img.shields.io/github/stars/Jamailar/Beav?style=flat-square) | ⭐ C | 小红书全域解决方案，开箱即用，一键安装，小红书AI工作台，自媒体素材库，AI写作+图片自动编排，小红书版OpenClaw、自媒体资产底座+AI工作台，支持小红书图文+小红书评论区下载、小红书AI创作、自媒体版WorkBuddy、小红书爬虫数据采集｜你桌面盒子里的AI小河狸🦫 |
 | [Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) | ![](https://img.shields.io/github/stars/Evil0ctal/Douyin_TikTok_Download_API?style=flat-square) | ⭐ C | 🚀 Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST API, MCP server, CLI and web console for posts, profiles, comments and playlists. Self-healing identity pool, Po... |
 | [mcp](https://github.com/supadata-ai/mcp) | ![](https://img.shields.io/github/stars/supadata-ai/mcp?style=flat-square) | ⭐ C | Official Supadata MCP Server - Adds powerful video & web scraping to Cursor, Claude and any other LLM clients. |
+| [social-media-agent-skills](https://github.com/ScrapeAtlas/social-media-agent-skills) | ![](https://img.shields.io/github/stars/ScrapeAtlas/social-media-agent-skills?style=flat-square) | ⭐ C | Social media research skills for AI agents: outlier posts, comment mining, transcripts, ad library teardowns, influencer prospecting and social listening across TikTok, Instagram, YouTube, X, Reddi... |
 | [creatorhub](https://github.com/3441293738/creatorhub) | ![](https://img.shields.io/github/stars/3441293738/creatorhub?style=flat-square) | ⭐ C | 多平台内容监控·采集·搬运 一个 Web 面板管起抖音 / 小红书 / 快手 / 视频号 / TikTok / 哔哩哔哩 / Instagram / 海外小红书(rednote) |
 
 ## Subtitle and Localization
