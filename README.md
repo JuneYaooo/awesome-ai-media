@@ -226,6 +226,7 @@
 | [remotion-superpowers](https://github.com/DojoCodingLabs/remotion-superpowers) | ![](https://img.shields.io/github/stars/DojoCodingLabs/remotion-superpowers?style=flat-square) | ⭐ C | 🎬 Claude Code plugin — full video production studio for Remotion. AI voiceovers, music, stock footage, image/video generation, TikTok captions, 3D, transitions & AI review loop. 5 MCP servers, 13 c... |
 | [AIEVv2](https://github.com/notivn/AIEVv2) | ![](https://img.shields.io/github/stars/notivn/AIEVv2?style=flat-square) | ⭐ C | Automatic AI video editing: Claude directs HyperFrames (HTML + GSAP motion graphics) and Remotion (timeline assembly). Karaoke subtitles, kinetic typography, sound effects, a timeline editor, text-... |
 | [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | ![](https://img.shields.io/github/stars/Orkas-AI/Orkas-VideoStudio?style=flat-square) | ⭐ B | Local-first TypeScript CLI and MCP toolkit for coding-agent-driven video composition, generation, editing, and automatic assembly from editable plans. |
+| [code2video-templates](https://github.com/vargHQ/code2video-templates) | ![](https://img.shields.io/github/stars/vargHQ/code2video-templates?style=flat-square) | ⭐ C | MIT video-as-code templates for coding agents: each folder has a SKILL.md and renders an MP4 locally with HyperFrames, headless Chrome and ffmpeg (iMessage chat stories, Apple Notes typing, a 3D foldable-phone mockup, WebGL logos, anime captions); the AI-footage templates call the varg API |
 
 ## Video Editing Libraries
 
