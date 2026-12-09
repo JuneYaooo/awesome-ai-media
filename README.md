@@ -226,6 +226,8 @@
 | [remotion-superpowers](https://github.com/DojoCodingLabs/remotion-superpowers) | ![](https://img.shields.io/github/stars/DojoCodingLabs/remotion-superpowers?style=flat-square) | ⭐ C | 🎬 Claude Code plugin — full video production studio for Remotion. AI voiceovers, music, stock footage, image/video generation, TikTok captions, 3D, transitions & AI review loop. 5 MCP servers, 13 c... |
 | [AIEVv2](https://github.com/notivn/AIEVv2) | ![](https://img.shields.io/github/stars/notivn/AIEVv2?style=flat-square) | ⭐ C | Automatic AI video editing: Claude directs HyperFrames (HTML + GSAP motion graphics) and Remotion (timeline assembly). Karaoke subtitles, kinetic typography, sound effects, a timeline editor, text-... |
 | [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | ![](https://img.shields.io/github/stars/Orkas-AI/Orkas-VideoStudio?style=flat-square) | ⭐ B | Local-first TypeScript CLI and MCP toolkit for coding-agent-driven video composition, generation, editing, and automatic assembly from editable plans. |
+| [motion-skills](https://github.com/iart-ai/motion-skills) | ![](https://img.shields.io/github/stars/iart-ai/motion-skills?style=flat-square) | ⭐ C | 56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iar... |
+| [agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) | ![](https://img.shields.io/github/stars/digitalsamba/agent-video-toolkit?style=flat-square) | ⭐ C | Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents |
 
 ## Video Editing Libraries
 
