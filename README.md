@@ -176,6 +176,7 @@
 | [capcut-pro-lebelin-video-editor](https://github.com/minaboshra933-stack/capcut-pro-lebelin-video-editor) | ![](https://img.shields.io/github/stars/minaboshra933-stack/capcut-pro-lebelin-video-editor?style=flat-square) | ⭐ C | Capcut Pro Lebelin delivers a streamlined editing workspace for structured video projects. |
 | [Knovum](https://github.com/madebyzan/knovum) | ![](https://img.shields.io/github/stars/madebyzan/knovum?style=flat-square) | ⭐ C | Local-first desktop workspace that transcribes recordings with speaker labels, keeps each answer tied to the timestamp it came from, and turns the selection into burned-in subtitle videos or voiceovers. |
 | [Javdex](https://github.com/JavdexLabs/Javdex) | ![](https://img.shields.io/github/stars/JavdexLabs/Javdex?style=flat-square) | ⭐ C | 以番号为核心的本地 JAV 影片库管理工具。支持自动扫描建库、插件刮削与批量翻译、内置 libmpv 播放及本地 AI 日中字幕，兼容 NFO 导入导出。覆盖 Windows / macOS / Linux，也可用 Docker 部署到 NAS，支持浏览器与 Jellyfin 兼容播放器（如 Infuse、网易爆米花）直接访问。 |
+| [ai-ttv-workflow](https://github.com/toki-plus/ai-ttv-workflow) | ![](https://img.shields.io/github/stars/toki-plus/ai-ttv-workflow?style=flat-square) | ⭐ C | AI TTV Workflow is a text-to-video prototype for narrated shorts with voice synthesis, SRT subtitles, vertical covers, and FFmpeg rendering. 支持配音、字幕、竖屏封面和渲染的知识短视频原型。 |
 
 ## AI Short Drama Generation
 
