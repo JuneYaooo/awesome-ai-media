@@ -88,6 +88,7 @@
 | [lindyson-ai](https://github.com/orylite/lindyson-ai) | ![](https://img.shields.io/github/stars/orylite/lindyson-ai?style=flat-square) | ⭐ C | AI video & image generation workspace for e-commerce teams, built on Volcengine Seedance / Seedream, with MCP for ChatGPT & Codex · 面向电商团队的 AI 视频与图片生成工作台 |
 | [otopilot](https://github.com/wj-sidiss/otopilot) | ![](https://img.shields.io/github/stars/wj-sidiss/otopilot?style=flat-square) | ⭐ C | Turn a topic into a finished YouTube Short/video: script, free & CC0 images, voice-over, subtitles, thumbnail. Runs locally, no key needed. Use with Claude Code / Codex. 15-language UI. MIT |
 | [moonreel](https://github.com/siri2moon/moonreel) | ![](https://img.shields.io/github/stars/siri2moon/moonreel?style=flat-square) | ⭐ C | Open-source Meta Muse video generator: no Muse video API yet, so MoonReel automates muse.ai for you. One idea in, a scripted, subtitled short video out for TikTok, Reels, Shorts and YouTube. |
+| [vipeak-ai-intro](https://github.com/vipeak/vipeak-ai-intro) | ![](https://img.shields.io/github/stars/vipeak/vipeak-ai-intro?style=flat-square) | ⭐ C | Uncensored NSFW AI video API & generator for adults — Seedance Spicy (2.5 & 3.0 NSFW), Wan NSFW, HappyWan, MAGI 2.0, 18+ text-to-video / image-to-video, AI character & companion video, async tasks,... |
 
 ## Social Media Automation
 
