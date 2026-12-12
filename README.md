@@ -230,6 +230,7 @@
 | [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | ![](https://img.shields.io/github/stars/Orkas-AI/Orkas-VideoStudio?style=flat-square) | ⭐ B | Local-first TypeScript CLI and MCP toolkit for coding-agent-driven video composition, generation, editing, and automatic assembly from editable plans. |
 | [motion-skills](https://github.com/iart-ai/motion-skills) | ![](https://img.shields.io/github/stars/iart-ai/motion-skills?style=flat-square) | ⭐ C | 56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iar... |
 | [agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) | ![](https://img.shields.io/github/stars/digitalsamba/agent-video-toolkit?style=flat-square) | ⭐ C | Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents |
+| [HyperFrames](https://github.com/heygen-com/hyperframes) | ![](https://img.shields.io/github/stars/heygen-com/hyperframes?style=flat-square) | ⭐ C | Write videos in HTML, CSS and JS animation (GSAP, Lottie, Three.js); each frame is rendered in headless Chrome and encoded to MP4 with FFmpeg. Ships a CLI and skills for Claude Code, Codex and other coding agents. Apache 2.0. |
 
 ## Video Editing Libraries
 
