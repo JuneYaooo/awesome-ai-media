@@ -92,6 +92,7 @@
 | [moonreel](https://github.com/siri2moon/moonreel) | ![](https://img.shields.io/github/stars/siri2moon/moonreel?style=flat-square) | ⭐ C | Open-source Meta Muse video generator: no Muse video API yet, so MoonReel automates muse.ai for you. One idea in, a scripted, subtitled short video out for TikTok, Reels, Shorts and YouTube. |
 | [vipeak-ai-intro](https://github.com/vipeak/vipeak-ai-intro) | ![](https://img.shields.io/github/stars/vipeak/vipeak-ai-intro?style=flat-square) | ⭐ C | Uncensored NSFW AI video API & generator for adults — Seedance Spicy (2.5 & 3.0 NSFW), Wan NSFW, HappyWan, MAGI 2.0, 18+ text-to-video / image-to-video, AI character & companion video, async tasks,... |
 | [lumreels](https://github.com/lumtekvn/lumreels) | ![](https://img.shields.io/github/stars/lumtekvn/lumreels?style=flat-square) | ⭐ C | Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. Edit your own footage, auto b-roll, long video to reels. MCP... |
+| [ShortDeck](https://github.com/chenwr727/ShortDeck) | ![](https://img.shields.io/github/stars/chenwr727/ShortDeck?style=flat-square) | ⭐ C | 链接进，成片出：把文章变成可直接发布的 1080×1920 竖屏口播视频。AI 写稿、Edge 免费配音、自动匹配素材，剧本与素材/版式两处人工确认。Windows 免安装，内置 ffmpeg，无需 GPU。 | Turn any article URL into a publish-ready vertical video with AI script, free TTS, auto fo... |
 
 ## Social Media Automation
 
