@@ -59,6 +59,7 @@
 | [Slidecut](https://github.com/CancelYourSaas/slidecut-mcp) | ![](https://img.shields.io/github/stars/CancelYourSaas/slidecut-mcp?style=flat-square) | ⭐ C | MCP server that makes TikTok / Instagram photo slideshows; your AI writes the slides and Slidecut renders them. Free, MIT, runs locally. |
 | [xinli](https://github.com/zhuiguangAI/xinli) | ![](https://img.shields.io/github/stars/zhuiguangAI/xinli?style=flat-square) | ⭐ C | AI爆款视频生成系统，抖音直播 无人直播 AI直播 AI直播语音回复，全网支持主流平台：Tiktok/抖音/快手/视频号 /小红书/拼多多/美团/淘宝等。特色功能：一键obs实时去重、音画同步、数字人服务等 |
 | [article2media](https://github.com/threerocks/article2media) | ![](https://img.shields.io/github/stars/threerocks/article2media?style=flat-square) | ⭐ C | 把一篇文章或一条视频（抖音、B 站、YouTube，先转逐字稿）一键做成小红书图文、杂志长图、公众号排版和 AI 配音口播短视频的开源 Claude Code / Codex Skill。21 套主题，自动验收，零 npm 依赖。 |
+| [Marly](https://github.com/waxeye7/youtube-shorts-finder) | ![](https://img.shields.io/github/stars/waxeye7/youtube-shorts-finder?style=flat-square) | ⭐ B | Web app (marly.studio) that turns Twitch/Kick/TikTok VOD links or uploaded videos into captioned 9:16 Shorts: AI picks the highlights, tracks the speaker, keeps source fps up to 60fps. Free tier, no signup. |
 
 ## AI Text-to-Video Models
 
