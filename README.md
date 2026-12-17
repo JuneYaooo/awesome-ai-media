@@ -117,6 +117,7 @@
 | [scrapeio-agent](https://github.com/xhoantran/scrapeio-agent) | ![](https://img.shields.io/github/stars/xhoantran/scrapeio-agent?style=flat-square) | ⭐ C | Agent skills for social media research: influencer discovery, creator vetting, competitor audits, transcripts, comments, trends, ad libraries. MCP server for TikTok, Instagram, YouTube, X and 29 more. |
 | [ReelFlow](https://github.com/pddamq/ReelFlow) | ![](https://img.shields.io/github/stars/pddamq/ReelFlow?style=flat-square) | ⭐ C | Local-First AI Short-Video Studio & MCP Server — Parse, Transcribe, Deconstruct Viral Hooks, Auto-Clip Livestreams & Multi-Platform Publish (Douyin/TikTok/Bilibili/Xiaohongshu) |
 | [X MCP](https://github.com/CancelYourSaas/x-mcp) | ![](https://img.shields.io/github/stars/CancelYourSaas/x-mcp?style=flat-square) | ⭐ C | MCP server that finds top posts and reply opportunities on X, drafts, schedules and posts through a small Chrome extension in your own logged-in browser. Free, MIT. |
+| [ai-youtube-shorts-generator](https://github.com/UniteDolphinDart/ai-youtube-shorts-generator) | ![](https://img.shields.io/github/stars/UniteDolphinDart/ai-youtube-shorts-generator?style=flat-square) | ⭐ C | AI YouTube Shorts Generator is an automated video creation tool that transforms long-form videos, scripts, or prompts into vertical short-form clips with dynamic captions and scene cuts. Content cr... |
 
 ## Social Media Crawlers
 
@@ -205,6 +206,7 @@
 | [novelvids](https://github.com/Anning01/novelvids) | ![](https://img.shields.io/github/stars/Anning01/novelvids?style=flat-square) | ⭐ C | 从故事创作、角色资产管理、分镜设计，到 AI 图片与视频生成，打造完整的开源 AI 漫剧与短剧创作工作台。支持创作助手、无限画布、本地部署与多模型接入。 |
 | [aid-studio](https://github.com/shijue-aid/aid-studio) | ![](https://img.shields.io/github/stars/shijue-aid/aid-studio?style=flat-square) | ⭐ C | 开源AI漫剧、AI短剧、AI电影与AI漫画创作平台，支持剧本、角色场景、智能分镜、图片与视频生成、配音及成片预览，多模型接入，可自行部署。预：无限画布、导演台。 |
 | [OpenMontage](https://github.com/charliewwdev/OpenMontage) | ![](https://img.shields.io/github/stars/charliewwdev/OpenMontage?style=flat-square) | ⭐ C | Open-source AI studio for short dramas, short videos and product ads: one-line idea → script, cast, storyboard, video, voice, edit. Self-hosted. | AI 短剧/短视频工坊 |
+| [opendesign-tv](https://github.com/nexu-io/opendesign-tv) | ![](https://img.shields.io/github/stars/nexu-io/opendesign-tv?style=flat-square) | ⭐ C | 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0... |
 | [Jellyfish](https://github.com/Forget-C/Jellyfish) | ![](https://img.shields.io/github/stars/Forget-C/Jellyfish?style=flat-square) | ⭐ C | 端到端的AI短剧生成｜An end-to-end production workspace for AI-generated short dramas. From script input to structured storyboarding, consistency management, shot preparation, video generation, and export. |
 
 ## AI Video Analysis and Notes
