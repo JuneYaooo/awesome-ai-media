@@ -184,6 +184,7 @@
 | [Knovum](https://github.com/madebyzan/knovum) | ![](https://img.shields.io/github/stars/madebyzan/knovum?style=flat-square) | ⭐ C | Local-first desktop workspace that transcribes recordings with speaker labels, keeps each answer tied to the timestamp it came from, and turns the selection into burned-in subtitle videos or voiceovers. |
 | [Javdex](https://github.com/JavdexLabs/Javdex) | ![](https://img.shields.io/github/stars/JavdexLabs/Javdex?style=flat-square) | ⭐ C | 以番号为核心的本地 JAV 影片库管理工具。支持自动扫描建库、插件刮削与批量翻译、内置 libmpv 播放及本地 AI 日中字幕，兼容 NFO 导入导出。覆盖 Windows / macOS / Linux，也可用 Docker 部署到 NAS，支持浏览器与 Jellyfin 兼容播放器（如 Infuse、网易爆米花）直接访问。 |
 | [ai-ttv-workflow](https://github.com/toki-plus/ai-ttv-workflow) | ![](https://img.shields.io/github/stars/toki-plus/ai-ttv-workflow?style=flat-square) | ⭐ C | AI TTV Workflow is a text-to-video prototype for narrated shorts with voice synthesis, SRT subtitles, vertical covers, and FFmpeg rendering. 支持配音、字幕、竖屏封面和渲染的知识短视频原型。 |
+| [capcut-pro-novelen-video-editor](https://github.com/Kingssan/capcut-pro-novelen-video-editor) | ![](https://img.shields.io/github/stars/Kingssan/capcut-pro-novelen-video-editor?style=flat-square) | ⭐ C | Auto-caption dialogue and animate clip position in Capcut Pro Novelen Video Editor. |
 
 ## AI Short Drama Generation
 
@@ -208,6 +209,7 @@
 | [OpenMontage](https://github.com/charliewwdev/OpenMontage) | ![](https://img.shields.io/github/stars/charliewwdev/OpenMontage?style=flat-square) | ⭐ C | Open-source AI studio for short dramas, short videos and product ads: one-line idea → script, cast, storyboard, video, voice, edit. Self-hosted. | AI 短剧/短视频工坊 |
 | [opendesign-tv](https://github.com/nexu-io/opendesign-tv) | ![](https://img.shields.io/github/stars/nexu-io/opendesign-tv?style=flat-square) | ⭐ C | 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0... |
 | [Jellyfish](https://github.com/Forget-C/Jellyfish) | ![](https://img.shields.io/github/stars/Forget-C/Jellyfish?style=flat-square) | ⭐ C | 端到端的AI短剧生成｜An end-to-end production workspace for AI-generated short dramas. From script input to structured storyboarding, consistency management, shot preparation, video generation, and export. |
+| [opentv](https://github.com/nexu-io/opentv) | ![](https://img.shields.io/github/stars/nexu-io/opentv?style=flat-square) | ⭐ C | 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0... |
 
 ## AI Video Analysis and Notes
 
