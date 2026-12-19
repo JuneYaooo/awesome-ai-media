@@ -185,6 +185,7 @@
 | [Javdex](https://github.com/JavdexLabs/Javdex) | ![](https://img.shields.io/github/stars/JavdexLabs/Javdex?style=flat-square) | ⭐ C | 以番号为核心的本地 JAV 影片库管理工具。支持自动扫描建库、插件刮削与批量翻译、内置 libmpv 播放及本地 AI 日中字幕，兼容 NFO 导入导出。覆盖 Windows / macOS / Linux，也可用 Docker 部署到 NAS，支持浏览器与 Jellyfin 兼容播放器（如 Infuse、网易爆米花）直接访问。 |
 | [ai-ttv-workflow](https://github.com/toki-plus/ai-ttv-workflow) | ![](https://img.shields.io/github/stars/toki-plus/ai-ttv-workflow?style=flat-square) | ⭐ C | AI TTV Workflow is a text-to-video prototype for narrated shorts with voice synthesis, SRT subtitles, vertical covers, and FFmpeg rendering. 支持配音、字幕、竖屏封面和渲染的知识短视频原型。 |
 | [capcut-pro-novelen-video-editor](https://github.com/Kingssan/capcut-pro-novelen-video-editor) | ![](https://img.shields.io/github/stars/Kingssan/capcut-pro-novelen-video-editor?style=flat-square) | ⭐ C | Auto-caption dialogue and animate clip position in Capcut Pro Novelen Video Editor. |
+| [vidtidy-mcp](https://github.com/langgoo5249-a11y/vidtidy-mcp) | ![](https://img.shields.io/github/stars/langgoo5249-a11y/vidtidy-mcp?style=flat-square) | ⭐ C | Remote/self-hosted MCP server for VidTidy AI video tools — subtitle and watermark removal, transcript extraction, quality enhancement via API ([vidtidy.cn](https://vidtidy.cn)) |
 
 ## AI Short Drama Generation
 
