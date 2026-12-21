@@ -262,6 +262,7 @@
 | [socaliseit](https://github.com/MerlinStacks/socaliseit) | ![](https://img.shields.io/github/stars/MerlinStacks/socaliseit?style=flat-square) | ⭐ C | A powerful social media management platform with multi-track video editing (Remotion), unified publishing across Instagram, TikTok, YouTube & more. Features AI-powered caption generation, cross-pla... |
 | [CapCut-v26](https://github.com/ApparitionStream/CapCut-v26) | ![](https://img.shields.io/github/stars/ApparitionStream/CapCut-v26?style=flat-square) | ⭐ C | Professional video editing suite featuring multi-track timeline editing, AI-powered effects, keyframe animation, and optimized 4K rendering tools. |
 | [capcut-pro-video-editor-latest](https://github.com/Dimnyohollow/capcut-pro-video-editor-latest) | ![](https://img.shields.io/github/stars/Dimnyohollow/capcut-pro-video-editor-latest?style=flat-square) | ⭐ C | CapCut Pro Video Editor Latest is an all-in-one, cross-platform video editing suite that equips creators with AI-powered tools, automated captions, background removal, premium effects, and high-res... |
+| [vertical-safe-zone-overlays](https://github.com/Djackey/vertical-safe-zone-overlays) | ![](https://img.shields.io/github/stars/Djackey/vertical-safe-zone-overlays?style=flat-square) | ⭐ C | MIT-licensed 2026 1080×1920 transparent PNG & SVG safe-zone overlays + JSON geometry spec for TikTok, Instagram Reels, and YouTube Shorts (Premiere Pro, DaVinci Resolve, CapCut, FCP, FFmpeg/Remotion). |
 
 ---
 
