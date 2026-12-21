@@ -118,6 +118,7 @@
 | [ReelFlow](https://github.com/pddamq/ReelFlow) | ![](https://img.shields.io/github/stars/pddamq/ReelFlow?style=flat-square) | ⭐ C | Local-First AI Short-Video Studio & MCP Server — Parse, Transcribe, Deconstruct Viral Hooks, Auto-Clip Livestreams & Multi-Platform Publish (Douyin/TikTok/Bilibili/Xiaohongshu) |
 | [X MCP](https://github.com/CancelYourSaas/x-mcp) | ![](https://img.shields.io/github/stars/CancelYourSaas/x-mcp?style=flat-square) | ⭐ C | MCP server that finds top posts and reply opportunities on X, drafts, schedules and posts through a small Chrome extension in your own logged-in browser. Free, MIT. |
 | [ai-youtube-shorts-generator](https://github.com/UniteDolphinDart/ai-youtube-shorts-generator) | ![](https://img.shields.io/github/stars/UniteDolphinDart/ai-youtube-shorts-generator?style=flat-square) | ⭐ C | AI YouTube Shorts Generator is an automated video creation tool that transforms long-form videos, scripts, or prompts into vertical short-form clips with dynamic captions and scene cuts. Content cr... |
+| [postory](https://github.com/postory-io/postory) | ![](https://img.shields.io/github/stars/postory-io/postory?style=flat-square) | ⭐ C | Open-source AI social media scheduler and AI content creator: posts, Shorts, images and carousels. Self-host with your own keys, or run it on your Claude Code, Codex, local models and others. |
 
 ## Social Media Crawlers
 
@@ -209,6 +210,7 @@
 | [OpenMontage](https://github.com/charliewwdev/OpenMontage) | ![](https://img.shields.io/github/stars/charliewwdev/OpenMontage?style=flat-square) | ⭐ C | Open-source AI studio for short dramas, short videos and product ads: one-line idea → script, cast, storyboard, video, voice, edit. Self-hosted. | AI 短剧/短视频工坊 |
 | [opendesign-tv](https://github.com/nexu-io/opendesign-tv) | ![](https://img.shields.io/github/stars/nexu-io/opendesign-tv?style=flat-square) | ⭐ C | 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0... |
 | [Jellyfish](https://github.com/Forget-C/Jellyfish) | ![](https://img.shields.io/github/stars/Forget-C/Jellyfish?style=flat-square) | ⭐ C | 端到端的AI短剧生成｜An end-to-end production workspace for AI-generated short dramas. From script input to structured storyboarding, consistency management, shot preparation, video generation, and export. |
+| [StarStage-drama-ai](https://github.com/dav-niu474/StarStage-drama-ai) | ![](https://img.shields.io/github/stars/dav-niu474/StarStage-drama-ai?style=flat-square) | ⭐ C | 🎬 AI短剧创作平台 — 从剧本到成片，一站式AI短剧制作工作台。支持70+大模型(GLM5.1/DeepSeek V4/Qwen3.5等)、图片生成、视频生成(Seedance 2.0)、AI配音，多供应商配置，Next.js 16全栈构建 |
 | [opentv](https://github.com/nexu-io/opentv) | ![](https://img.shields.io/github/stars/nexu-io/opentv?style=flat-square) | ⭐ C | 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0... |
 
 ## AI Video Analysis and Notes
