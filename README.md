@@ -264,6 +264,7 @@
 | [socaliseit](https://github.com/MerlinStacks/socaliseit) | ![](https://img.shields.io/github/stars/MerlinStacks/socaliseit?style=flat-square) | ⭐ C | A powerful social media management platform with multi-track video editing (Remotion), unified publishing across Instagram, TikTok, YouTube & more. Features AI-powered caption generation, cross-pla... |
 | [CapCut-v26](https://github.com/ApparitionStream/CapCut-v26) | ![](https://img.shields.io/github/stars/ApparitionStream/CapCut-v26?style=flat-square) | ⭐ C | Professional video editing suite featuring multi-track timeline editing, AI-powered effects, keyframe animation, and optimized 4K rendering tools. |
 | [capcut-pro-video-editor-latest](https://github.com/Dimnyohollow/capcut-pro-video-editor-latest) | ![](https://img.shields.io/github/stars/Dimnyohollow/capcut-pro-video-editor-latest?style=flat-square) | ⭐ C | CapCut Pro Video Editor Latest is an all-in-one, cross-platform video editing suite that equips creators with AI-powered tools, automated captions, background removal, premium effects, and high-res... |
+| [CreativeWorkshop-for-Agents](https://github.com/imagine-art/CreativeWorkshop-for-Agents) | ![](https://img.shields.io/github/stars/imagine-art/CreativeWorkshop-for-Agents?style=flat-square) | ⭐ C | Creative tools for Claude and AI agents: a free, offline MCP server for image and video editing, background removal, audio, PDF, SVG, 3D and fonts. |
 
 ---
 
