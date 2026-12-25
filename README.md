@@ -188,6 +188,8 @@
 | [capcut-pro-novelen-video-editor](https://github.com/Kingssan/capcut-pro-novelen-video-editor) | ![](https://img.shields.io/github/stars/Kingssan/capcut-pro-novelen-video-editor?style=flat-square) | ⭐ C | Auto-caption dialogue and animate clip position in Capcut Pro Novelen Video Editor. |
 | [LocalVideoFactory](https://github.com/hafung/LocalVideoFactory) | ![](https://img.shields.io/github/stars/hafung/LocalVideoFactory?style=flat-square) | ⭐ C | 🎬 本地 AI 短视频工厂：文案 → 分镜 → 配音 → 字幕 → 画面 → MP4。Local-first AI short-video studio: multimodal editing, voice cloning, dynamic captions, B-roll and open music. CPU inference, open source. |
 
+| [vidtidy-mcp](https://github.com/langgoo5249-a11y/vidtidy-mcp) | ![](https://img.shields.io/github/stars/langgoo5249-a11y/vidtidy-mcp?style=flat-square) | ⭐ C | Remote/self-hosted MCP server for VidTidy AI video tools — subtitle and watermark removal, transcript extraction, quality enhancement via API ([vidtidy.cn](https://vidtidy.cn)) |
+
 ## AI Short Drama Generation
 
 | Project | Stars | Grade | Description |
