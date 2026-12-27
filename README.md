@@ -213,6 +213,7 @@
 | [Jellyfish](https://github.com/Forget-C/Jellyfish) | ![](https://img.shields.io/github/stars/Forget-C/Jellyfish?style=flat-square) | ⭐ C | 端到端的AI短剧生成｜An end-to-end production workspace for AI-generated short dramas. From script input to structured storyboarding, consistency management, shot preparation, video generation, and export. |
 | [StarStage-drama-ai](https://github.com/dav-niu474/StarStage-drama-ai) | ![](https://img.shields.io/github/stars/dav-niu474/StarStage-drama-ai?style=flat-square) | ⭐ C | 🎬 AI短剧创作平台 — 从剧本到成片，一站式AI短剧制作工作台。支持70+大模型(GLM5.1/DeepSeek V4/Qwen3.5等)、图片生成、视频生成(Seedance 2.0)、AI配音，多供应商配置，Next.js 16全栈构建 |
 | [opentv](https://github.com/nexu-io/opentv) | ![](https://img.shields.io/github/stars/nexu-io/opentv?style=flat-square) | ⭐ C | 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0... |
+| [wind-comic](https://github.com/ChrisChen667788/wind-comic) | ![](https://img.shields.io/github/stars/ChrisChen667788/wind-comic?style=flat-square) | ⭐ C | Self-hosted AI video studio for short dramas and motion comics. Block scenes in 3D, reuse characters and props, retake a shot and export a subtitled cut. Try the demo without API keys. 开源 AI 短剧与漫剧工作台。 |
 
 ## AI Video Analysis and Notes
 
