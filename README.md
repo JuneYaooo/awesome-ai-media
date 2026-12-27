@@ -187,6 +187,7 @@
 | [ai-ttv-workflow](https://github.com/toki-plus/ai-ttv-workflow) | ![](https://img.shields.io/github/stars/toki-plus/ai-ttv-workflow?style=flat-square) | ⭐ C | AI TTV Workflow is a text-to-video prototype for narrated shorts with voice synthesis, SRT subtitles, vertical covers, and FFmpeg rendering. 支持配音、字幕、竖屏封面和渲染的知识短视频原型。 |
 | [capcut-pro-novelen-video-editor](https://github.com/Kingssan/capcut-pro-novelen-video-editor) | ![](https://img.shields.io/github/stars/Kingssan/capcut-pro-novelen-video-editor?style=flat-square) | ⭐ C | Auto-caption dialogue and animate clip position in Capcut Pro Novelen Video Editor. |
 | [LocalVideoFactory](https://github.com/hafung/LocalVideoFactory) | ![](https://img.shields.io/github/stars/hafung/LocalVideoFactory?style=flat-square) | ⭐ C | 🎬 本地 AI 短视频工厂：文案 → 分镜 → 配音 → 字幕 → 画面 → MP4。Local-first AI short-video studio: multimodal editing, voice cloning, dynamic captions, B-roll and open music. CPU inference, open source. |
+| [neougc/agent-skills](https://github.com/neougc/agent-skills) | ![](https://img.shields.io/github/stars/neougc/agent-skills?style=flat-square) | ⭐ C | MIT-licensed offline Python CLI toolkit & agent skill for short-form video creators: EN/CJK text-to-SRT/VTT subtitle timing (`txt_to_srt.py`), 3-second hook pacing & beat splitter (`script_pacing.py`), and 9:16 TikTok/Reels/Shorts safe-zone checker (`safe_zone_check.py`), with optional hosted MCP video rendering. |
 
 ## AI Short Drama Generation
 
