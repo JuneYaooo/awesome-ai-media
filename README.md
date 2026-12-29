@@ -119,6 +119,7 @@
 | [X MCP](https://github.com/CancelYourSaas/x-mcp) | ![](https://img.shields.io/github/stars/CancelYourSaas/x-mcp?style=flat-square) | ⭐ C | MCP server that finds top posts and reply opportunities on X, drafts, schedules and posts through a small Chrome extension in your own logged-in browser. Free, MIT. |
 | [ai-youtube-shorts-generator](https://github.com/UniteDolphinDart/ai-youtube-shorts-generator) | ![](https://img.shields.io/github/stars/UniteDolphinDart/ai-youtube-shorts-generator?style=flat-square) | ⭐ C | AI YouTube Shorts Generator is an automated video creation tool that transforms long-form videos, scripts, or prompts into vertical short-form clips with dynamic captions and scene cuts. Content cr... |
 | [postory](https://github.com/postory-io/postory) | ![](https://img.shields.io/github/stars/postory-io/postory?style=flat-square) | ⭐ C | Open-source AI social media scheduler and AI content creator: posts, Shorts, images and carousels. Self-host with your own keys, or run it on your Claude Code, Codex, local models and others. |
+| [cupcat](https://github.com/guigulaoshi/cupcat) | ![](https://img.shields.io/github/stars/guigulaoshi/cupcat?style=flat-square) | ⭐ C | Your one-person media studio, run by agents: edit by chatting, teleprompter recording, multi-platform live streaming and one dashboard for every platform · 一个人的自媒体工作室，Agent 帮你干。 |
 
 ## Social Media Crawlers
 
@@ -187,6 +188,7 @@
 | [ai-ttv-workflow](https://github.com/toki-plus/ai-ttv-workflow) | ![](https://img.shields.io/github/stars/toki-plus/ai-ttv-workflow?style=flat-square) | ⭐ C | AI TTV Workflow is a text-to-video prototype for narrated shorts with voice synthesis, SRT subtitles, vertical covers, and FFmpeg rendering. 支持配音、字幕、竖屏封面和渲染的知识短视频原型。 |
 | [capcut-pro-novelen-video-editor](https://github.com/Kingssan/capcut-pro-novelen-video-editor) | ![](https://img.shields.io/github/stars/Kingssan/capcut-pro-novelen-video-editor?style=flat-square) | ⭐ C | Auto-caption dialogue and animate clip position in Capcut Pro Novelen Video Editor. |
 | [LocalVideoFactory](https://github.com/hafung/LocalVideoFactory) | ![](https://img.shields.io/github/stars/hafung/LocalVideoFactory?style=flat-square) | ⭐ C | 🎬 本地 AI 短视频工厂：文案 → 分镜 → 配音 → 字幕 → 画面 → MP4。Local-first AI short-video studio: multimodal editing, voice cloning, dynamic captions, B-roll and open music. CPU inference, open source. |
+| [supoclip](https://github.com/FujiwaraChoki/supoclip) | ![](https://img.shields.io/github/stars/FujiwaraChoki/supoclip?style=flat-square) | ⭐ C | Self-hosted OpusClip alternative: AI video clipper that turns long videos into captioned Shorts, Reels and TikToks. Docker, API, MCP server. |
 
 ## AI Short Drama Generation
 
@@ -244,6 +246,7 @@
 | [motion-skills](https://github.com/iart-ai/motion-skills) | ![](https://img.shields.io/github/stars/iart-ai/motion-skills?style=flat-square) | ⭐ C | 56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iar... |
 | [agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) | ![](https://img.shields.io/github/stars/digitalsamba/agent-video-toolkit?style=flat-square) | ⭐ C | Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents |
 | [HyperFrames](https://github.com/heygen-com/hyperframes) | ![](https://img.shields.io/github/stars/heygen-com/hyperframes?style=flat-square) | ⭐ A | Write videos in HTML, CSS and JS animation (GSAP, Lottie, Three.js); each frame is rendered in headless Chrome and encoded to MP4 with FFmpeg. Ships a CLI and skills for Claude Code, Codex and other coding agents. Apache 2.0. |
+| [explainer-video](https://github.com/doorlessai/explainer-video) | ![](https://img.shields.io/github/stars/doorlessai/explainer-video?style=flat-square) | ⭐ C | Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex,... |
 | [code2video-templates](https://github.com/vargHQ/code2video-templates) | ![](https://img.shields.io/github/stars/vargHQ/code2video-templates?style=flat-square) | ⭐ C | MIT video-as-code templates for coding agents: each folder has a SKILL.md and renders an MP4 locally with HyperFrames, headless Chrome and ffmpeg (iMessage chat stories, Apple Notes typing, a 3D foldable-phone mockup, WebGL logos, anime captions); the AI-footage templates call the varg API |
 
 ## Video Editing Libraries
