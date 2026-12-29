@@ -119,6 +119,7 @@
 | [X MCP](https://github.com/CancelYourSaas/x-mcp) | ![](https://img.shields.io/github/stars/CancelYourSaas/x-mcp?style=flat-square) | ⭐ C | MCP server that finds top posts and reply opportunities on X, drafts, schedules and posts through a small Chrome extension in your own logged-in browser. Free, MIT. |
 | [ai-youtube-shorts-generator](https://github.com/UniteDolphinDart/ai-youtube-shorts-generator) | ![](https://img.shields.io/github/stars/UniteDolphinDart/ai-youtube-shorts-generator?style=flat-square) | ⭐ C | AI YouTube Shorts Generator is an automated video creation tool that transforms long-form videos, scripts, or prompts into vertical short-form clips with dynamic captions and scene cuts. Content cr... |
 | [postory](https://github.com/postory-io/postory) | ![](https://img.shields.io/github/stars/postory-io/postory?style=flat-square) | ⭐ C | Open-source AI social media scheduler and AI content creator: posts, Shorts, images and carousels. Self-host with your own keys, or run it on your Claude Code, Codex, local models and others. |
+| [cupcat](https://github.com/guigulaoshi/cupcat) | ![](https://img.shields.io/github/stars/guigulaoshi/cupcat?style=flat-square) | ⭐ C | Your one-person media studio, run by agents: edit by chatting, teleprompter recording, multi-platform live streaming and one dashboard for every platform · 一个人的自媒体工作室，Agent 帮你干。 |
 
 ## Social Media Crawlers
 
@@ -186,6 +187,8 @@
 | [Javdex](https://github.com/JavdexLabs/Javdex) | ![](https://img.shields.io/github/stars/JavdexLabs/Javdex?style=flat-square) | ⭐ C | 以番号为核心的本地 JAV 影片库管理工具。支持自动扫描建库、插件刮削与批量翻译、内置 libmpv 播放及本地 AI 日中字幕，兼容 NFO 导入导出。覆盖 Windows / macOS / Linux，也可用 Docker 部署到 NAS，支持浏览器与 Jellyfin 兼容播放器（如 Infuse、网易爆米花）直接访问。 |
 | [ai-ttv-workflow](https://github.com/toki-plus/ai-ttv-workflow) | ![](https://img.shields.io/github/stars/toki-plus/ai-ttv-workflow?style=flat-square) | ⭐ C | AI TTV Workflow is a text-to-video prototype for narrated shorts with voice synthesis, SRT subtitles, vertical covers, and FFmpeg rendering. 支持配音、字幕、竖屏封面和渲染的知识短视频原型。 |
 | [capcut-pro-novelen-video-editor](https://github.com/Kingssan/capcut-pro-novelen-video-editor) | ![](https://img.shields.io/github/stars/Kingssan/capcut-pro-novelen-video-editor?style=flat-square) | ⭐ C | Auto-caption dialogue and animate clip position in Capcut Pro Novelen Video Editor. |
+| [LocalVideoFactory](https://github.com/hafung/LocalVideoFactory) | ![](https://img.shields.io/github/stars/hafung/LocalVideoFactory?style=flat-square) | ⭐ C | 🎬 本地 AI 短视频工厂：文案 → 分镜 → 配音 → 字幕 → 画面 → MP4。Local-first AI short-video studio: multimodal editing, voice cloning, dynamic captions, B-roll and open music. CPU inference, open source. |
+| [supoclip](https://github.com/FujiwaraChoki/supoclip) | ![](https://img.shields.io/github/stars/FujiwaraChoki/supoclip?style=flat-square) | ⭐ C | Self-hosted OpusClip alternative: AI video clipper that turns long videos into captioned Shorts, Reels and TikToks. Docker, API, MCP server. |
 
 ## AI Short Drama Generation
 
@@ -212,6 +215,7 @@
 | [Jellyfish](https://github.com/Forget-C/Jellyfish) | ![](https://img.shields.io/github/stars/Forget-C/Jellyfish?style=flat-square) | ⭐ C | 端到端的AI短剧生成｜An end-to-end production workspace for AI-generated short dramas. From script input to structured storyboarding, consistency management, shot preparation, video generation, and export. |
 | [StarStage-drama-ai](https://github.com/dav-niu474/StarStage-drama-ai) | ![](https://img.shields.io/github/stars/dav-niu474/StarStage-drama-ai?style=flat-square) | ⭐ C | 🎬 AI短剧创作平台 — 从剧本到成片，一站式AI短剧制作工作台。支持70+大模型(GLM5.1/DeepSeek V4/Qwen3.5等)、图片生成、视频生成(Seedance 2.0)、AI配音，多供应商配置，Next.js 16全栈构建 |
 | [opentv](https://github.com/nexu-io/opentv) | ![](https://img.shields.io/github/stars/nexu-io/opentv?style=flat-square) | ⭐ C | 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0... |
+| [wind-comic](https://github.com/ChrisChen667788/wind-comic) | ![](https://img.shields.io/github/stars/ChrisChen667788/wind-comic?style=flat-square) | ⭐ C | Self-hosted AI video studio for short dramas and motion comics. Block scenes in 3D, reuse characters and props, retake a shot and export a subtitled cut. Try the demo without API keys. 开源 AI 短剧与漫剧工作台。 |
 
 ## AI Video Analysis and Notes
 
@@ -242,6 +246,7 @@
 | [motion-skills](https://github.com/iart-ai/motion-skills) | ![](https://img.shields.io/github/stars/iart-ai/motion-skills?style=flat-square) | ⭐ C | 56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iar... |
 | [agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) | ![](https://img.shields.io/github/stars/digitalsamba/agent-video-toolkit?style=flat-square) | ⭐ C | Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents |
 | [HyperFrames](https://github.com/heygen-com/hyperframes) | ![](https://img.shields.io/github/stars/heygen-com/hyperframes?style=flat-square) | ⭐ A | HeyGen's open-source AI video editor: edit your own footage or make new videos by chatting with your AI agent (Claude Code, Codex and others); videos are written in HTML, CSS and JS animation and rendered to MP4 locally. Apache 2.0. |
+| [explainer-video](https://github.com/doorlessai/explainer-video) | ![](https://img.shields.io/github/stars/doorlessai/explainer-video?style=flat-square) | ⭐ C | Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex,... |
 | [code2video-templates](https://github.com/vargHQ/code2video-templates) | ![](https://img.shields.io/github/stars/vargHQ/code2video-templates?style=flat-square) | ⭐ C | MIT video-as-code templates for coding agents: each folder has a SKILL.md and renders an MP4 locally with HyperFrames, headless Chrome and ffmpeg (iMessage chat stories, Apple Notes typing, a 3D foldable-phone mockup, WebGL logos, anime captions); the AI-footage templates call the varg API |
 
 ## Video Editing Libraries
@@ -264,6 +269,7 @@
 | [socaliseit](https://github.com/MerlinStacks/socaliseit) | ![](https://img.shields.io/github/stars/MerlinStacks/socaliseit?style=flat-square) | ⭐ C | A powerful social media management platform with multi-track video editing (Remotion), unified publishing across Instagram, TikTok, YouTube & more. Features AI-powered caption generation, cross-pla... |
 | [CapCut-v26](https://github.com/ApparitionStream/CapCut-v26) | ![](https://img.shields.io/github/stars/ApparitionStream/CapCut-v26?style=flat-square) | ⭐ C | Professional video editing suite featuring multi-track timeline editing, AI-powered effects, keyframe animation, and optimized 4K rendering tools. |
 | [capcut-pro-video-editor-latest](https://github.com/Dimnyohollow/capcut-pro-video-editor-latest) | ![](https://img.shields.io/github/stars/Dimnyohollow/capcut-pro-video-editor-latest?style=flat-square) | ⭐ C | CapCut Pro Video Editor Latest is an all-in-one, cross-platform video editing suite that equips creators with AI-powered tools, automated captions, background removal, premium effects, and high-res... |
+| [CreativeWorkshop-for-Agents](https://github.com/imagine-art/CreativeWorkshop-for-Agents) | ![](https://img.shields.io/github/stars/imagine-art/CreativeWorkshop-for-Agents?style=flat-square) | ⭐ C | Creative tools for Claude and AI agents: a free, offline MCP server for image and video editing, background removal, audio, PDF, SVG, 3D and fonts. |
 
 ---
 
