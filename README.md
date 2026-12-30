@@ -120,6 +120,7 @@
 | [ai-youtube-shorts-generator](https://github.com/UniteDolphinDart/ai-youtube-shorts-generator) | ![](https://img.shields.io/github/stars/UniteDolphinDart/ai-youtube-shorts-generator?style=flat-square) | ⭐ C | AI YouTube Shorts Generator is an automated video creation tool that transforms long-form videos, scripts, or prompts into vertical short-form clips with dynamic captions and scene cuts. Content cr... |
 | [postory](https://github.com/postory-io/postory) | ![](https://img.shields.io/github/stars/postory-io/postory?style=flat-square) | ⭐ C | Open-source AI social media scheduler and AI content creator: posts, Shorts, images and carousels. Self-host with your own keys, or run it on your Claude Code, Codex, local models and others. |
 | [cupcat](https://github.com/guigulaoshi/cupcat) | ![](https://img.shields.io/github/stars/guigulaoshi/cupcat?style=flat-square) | ⭐ C | Your one-person media studio, run by agents: edit by chatting, teleprompter recording, multi-platform live streaming and one dashboard for every platform · 一个人的自媒体工作室，Agent 帮你干。 |
+| [Blotato MCP](https://github.com/blotato/blotato-mcp) | ![](https://img.shields.io/github/stars/blotato/blotato-mcp?style=flat-square) | ⭐ C | Hosted MCP server and agent skills for scheduling and publishing posts to 13 platforms, comment-to-DM automations, AI images and videos, and analytics. Needs a Blotato account (7-day free trial, then paid). |
 
 ## Social Media Crawlers
 
