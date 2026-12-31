@@ -250,6 +250,7 @@
 | [HyperFrames](https://github.com/heygen-com/hyperframes) | ![](https://img.shields.io/github/stars/heygen-com/hyperframes?style=flat-square) | ⭐ A | Write videos in HTML, CSS and JS animation (GSAP, Lottie, Three.js); each frame is rendered in headless Chrome and encoded to MP4 with FFmpeg. Ships a CLI and skills for Claude Code, Codex and other coding agents. Apache 2.0. |
 | [explainer-video](https://github.com/doorlessai/explainer-video) | ![](https://img.shields.io/github/stars/doorlessai/explainer-video?style=flat-square) | ⭐ C | Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex,... |
 | [code2video-templates](https://github.com/vargHQ/code2video-templates) | ![](https://img.shields.io/github/stars/vargHQ/code2video-templates?style=flat-square) | ⭐ C | MIT video-as-code templates for coding agents: each folder has a SKILL.md and renders an MP4 locally with HyperFrames, headless Chrome and ffmpeg (iMessage chat stories, Apple Notes typing, a 3D foldable-phone mockup, WebGL logos, anime captions); the AI-footage templates call the varg API |
+| **[movoa-unlimited-video-kit](https://github.com/abirhasan7636/movoa-unlimited-video-kit)** | Zero-dep Node.js CLI, Agent Skill (SKILL.md), Hurl collection, and live Streamable HTTP MCP + OpenAPI 3.1.0 toolkit for unlimited AI video generation with native synced sound. |
 
 ## Video Editing Libraries
 
