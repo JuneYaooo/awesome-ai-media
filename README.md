@@ -189,6 +189,8 @@
 | [capcut-pro-novelen-video-editor](https://github.com/Kingssan/capcut-pro-novelen-video-editor) | ![](https://img.shields.io/github/stars/Kingssan/capcut-pro-novelen-video-editor?style=flat-square) | ⭐ C | Auto-caption dialogue and animate clip position in Capcut Pro Novelen Video Editor. |
 | [LocalVideoFactory](https://github.com/hafung/LocalVideoFactory) | ![](https://img.shields.io/github/stars/hafung/LocalVideoFactory?style=flat-square) | ⭐ C | 🎬 本地 AI 短视频工厂：文案 → 分镜 → 配音 → 字幕 → 画面 → MP4。Local-first AI short-video studio: multimodal editing, voice cloning, dynamic captions, B-roll and open music. CPU inference, open source. |
 | [supoclip](https://github.com/FujiwaraChoki/supoclip) | ![](https://img.shields.io/github/stars/FujiwaraChoki/supoclip?style=flat-square) | ⭐ C | Self-hosted OpusClip alternative: AI video clipper that turns long videos into captioned Shorts, Reels and TikToks. Docker, API, MCP server. |
+| [DMRStudio](https://github.com/jiabenguiyin/DMRStudio) | ![](https://img.shields.io/github/stars/jiabenguiyin/DMRStudio?style=flat-square) | ⭐ C | DMR Studio 1.1｜Windows 自动录播工具。多直播间监控、定时录制、按时长分段、弹幕渲染和 B 站分 P 投稿，附带本地字幕与剪辑工具。 |
+| [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | ![](https://img.shields.io/github/stars/kajisho5/ffmpeg-skill?style=flat-square) | ⭐ C | Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. ... |
 
 ## AI Short Drama Generation
 
