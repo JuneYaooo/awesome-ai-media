@@ -228,6 +228,7 @@
 | [BibiGPT-v1](https://github.com/JimmyLv/BibiGPT-v1) | ![](https://img.shields.io/github/stars/JimmyLv/BibiGPT-v1?style=flat-square) | ⭐ A | One-click AI video summary — supports Bilibili, YouTube, podcasts |
 | [BiliNote](https://github.com/JefferyHcool/BiliNote) | ![](https://img.shields.io/github/stars/JefferyHcool/BiliNote?style=flat-square) | ⭐ A | AI-powered video note generation from Bilibili and other platforms |
 | [AI-Media2Doc](https://github.com/hanshuaikang/AI-Media2Doc) | ![](https://img.shields.io/github/stars/hanshuaikang/AI-Media2Doc?style=flat-square) | ⭐ A | Turn audio/video into Xiaohongshu posts, public-account articles, mind maps, notes, summaries, subtitles, and screenshot-rich documents |
+| [riffsheet](https://github.com/riffkit/riffsheet) | ![](https://img.shields.io/github/stars/riffkit/riffsheet?style=flat-square) | ⭐ C | Agent skill that breaks down a short video shot by shot on your own machine: ffmpeg measures cuts, caption times and loudness, and your coding agent writes what happens, why it holds a viewer and what your own version has to keep. Free, MIT. |
 
 ## AI Digital Human
 
