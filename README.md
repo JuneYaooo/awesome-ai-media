@@ -93,6 +93,7 @@
 | [vipeak-ai-intro](https://github.com/vipeak/vipeak-ai-intro) | ![](https://img.shields.io/github/stars/vipeak/vipeak-ai-intro?style=flat-square) | ⭐ C | Uncensored NSFW AI video API & generator for adults — Seedance Spicy (2.5 & 3.0 NSFW), Wan NSFW, HappyWan, MAGI 2.0, 18+ text-to-video / image-to-video, AI character & companion video, async tasks,... |
 | [lumreels](https://github.com/lumtekvn/lumreels) | ![](https://img.shields.io/github/stars/lumtekvn/lumreels?style=flat-square) | ⭐ C | Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. Edit your own footage, auto b-roll, long video to reels. MCP... |
 | [ShortDeck](https://github.com/chenwr727/ShortDeck) | ![](https://img.shields.io/github/stars/chenwr727/ShortDeck?style=flat-square) | ⭐ C | 链接进，成片出：把文章变成可直接发布的 1080×1920 竖屏口播视频。AI 写稿、Edge 免费配音、自动匹配素材，剧本与素材/版式两处人工确认。Windows 免安装，内置 ffmpeg，无需 GPU。 | Turn any article URL into a publish-ready vertical video with AI script, free TTS, auto fo... |
+| [EverWorld-Omni](https://github.com/everworld-games/EverWorld-Omni) | ![](https://img.shields.io/github/stars/everworld-games/EverWorld-Omni?style=flat-square) | ⭐ C | EverWorld-Omni 1.0 — one 33B model for four audio-video generation modes (T2VA · I2VA · FL2VA · REF2VA) |
 
 ## Social Media Automation
 
@@ -137,6 +138,7 @@
 | [Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) | ![](https://img.shields.io/github/stars/Evil0ctal/Douyin_TikTok_Download_API?style=flat-square) | ⭐ C | 🚀 Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST API, MCP server, CLI and web console for posts, profiles, comments and playlists. Self-healing identity pool, Po... |
 | [mcp](https://github.com/supadata-ai/mcp) | ![](https://img.shields.io/github/stars/supadata-ai/mcp?style=flat-square) | ⭐ C | Official Supadata MCP Server - Adds powerful video & web scraping to Cursor, Claude and any other LLM clients. |
 | [social-media-agent-skills](https://github.com/ScrapeAtlas/social-media-agent-skills) | ![](https://img.shields.io/github/stars/ScrapeAtlas/social-media-agent-skills?style=flat-square) | ⭐ C | Social media research skills for AI agents: outlier posts, comment mining, transcripts, ad library teardowns, influencer prospecting and social listening across TikTok, Instagram, YouTube, X, Reddi... |
+| [OpenMediaCrawl](https://github.com/Tommyapi/OpenMediaCrawl) | ![](https://img.shields.io/github/stars/Tommyapi/OpenMediaCrawl?style=flat-square) | ⭐ C | MIT 开源可商用的自媒体批量采集：小红书/抖音/快手/B站/微博/TikTok/X 搜索、详情、博主、评论、二级评论、媒体下载、断点续爬、词云、Web UI。Node-only, built on catbus. |
 | [creatorhub](https://github.com/3441293738/creatorhub) | ![](https://img.shields.io/github/stars/3441293738/creatorhub?style=flat-square) | ⭐ C | 多平台内容监控·采集·搬运 一个 Web 面板管起抖音 / 小红书 / 快手 / 视频号 / TikTok / 哔哩哔哩 / Instagram / 海外小红书(rednote) |
 
 ## Subtitle and Localization
