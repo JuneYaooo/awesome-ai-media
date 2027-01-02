@@ -220,6 +220,7 @@
 | [StarStage-drama-ai](https://github.com/dav-niu474/StarStage-drama-ai) | ![](https://img.shields.io/github/stars/dav-niu474/StarStage-drama-ai?style=flat-square) | ⭐ C | 🎬 AI短剧创作平台 — 从剧本到成片，一站式AI短剧制作工作台。支持70+大模型(GLM5.1/DeepSeek V4/Qwen3.5等)、图片生成、视频生成(Seedance 2.0)、AI配音，多供应商配置，Next.js 16全栈构建 |
 | [opentv](https://github.com/nexu-io/opentv) | ![](https://img.shields.io/github/stars/nexu-io/opentv?style=flat-square) | ⭐ C | 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0... |
 | [wind-comic](https://github.com/ChrisChen667788/wind-comic) | ![](https://img.shields.io/github/stars/ChrisChen667788/wind-comic?style=flat-square) | ⭐ C | Self-hosted AI video studio for short dramas and motion comics. Block scenes in 3D, reuse characters and props, retake a shot and export a subtitled cut. Try the demo without API keys. 开源 AI 短剧与漫剧工作台。 |
+| [ywave-studio-kit](https://github.com/yuanweizhang94-crypto/ywave-studio-kit) | ![](https://img.shields.io/github/stars/yuanweizhang94-crypto/ywave-studio-kit?style=flat-square) | ⭐ C | Zero-dependency MIT open-source AI short-drama & manju workbench, resumable batch CLI, 11-tool MCP server, and Agent Skill (storyboards, face-locked keyframes, two-stage video rendering, dubbing & upscaling). 开源 AI 漫剧分镜工作台、断点续跑批量 CLI、MCP 与 Agent Skill。 |
 
 ## AI Video Analysis and Notes
 
@@ -252,6 +253,7 @@
 | [HyperFrames](https://github.com/heygen-com/hyperframes) | ![](https://img.shields.io/github/stars/heygen-com/hyperframes?style=flat-square) | ⭐ A | Write videos in HTML, CSS and JS animation (GSAP, Lottie, Three.js); each frame is rendered in headless Chrome and encoded to MP4 with FFmpeg. Ships a CLI and skills for Claude Code, Codex and other coding agents. Apache 2.0. |
 | [explainer-video](https://github.com/doorlessai/explainer-video) | ![](https://img.shields.io/github/stars/doorlessai/explainer-video?style=flat-square) | ⭐ C | Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex,... |
 | [code2video-templates](https://github.com/vargHQ/code2video-templates) | ![](https://img.shields.io/github/stars/vargHQ/code2video-templates?style=flat-square) | ⭐ C | MIT video-as-code templates for coding agents: each folder has a SKILL.md and renders an MP4 locally with HyperFrames, headless Chrome and ffmpeg (iMessage chat stories, Apple Notes typing, a 3D foldable-phone mockup, WebGL logos, anime captions); the AI-footage templates call the varg API |
+| [ywave-ai-video-mcp](https://github.com/yuanweizhang94-crypto/ywave-ai-video-mcp) | ![](https://img.shields.io/github/stars/yuanweizhang94-crypto/ywave-ai-video-mcp?style=flat-square) | ⭐ C | Zero-dependency MIT MCP server (11 tools) for coding agents (Claude Code, Cursor, Codex, Cline): live AI video pricing & 12h health routing, multi-episode budget estimation, Open v1 codegen, and direct image/video/audio generation. |
 
 ## Video Editing Libraries
 
